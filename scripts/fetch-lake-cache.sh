@@ -31,7 +31,7 @@ for arg in "$@"; do
   case "$arg" in
     --force) force=true ;;
     --strict) check=strict ;;
-    --deps-strict) check=deps-strict ;;
+    --deps-strict) check="deps-strict" ;;
     --no-check) check=none ;;
     -h|--help) sed -n '2,/^set -euo/p' "$0" | sed '$d; s/^# \{0,1\}//'; exit 0 ;;
     *) echo "fetch-lake-cache: unknown argument $arg" >&2; exit 2 ;;
